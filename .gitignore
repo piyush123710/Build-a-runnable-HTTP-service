@@ -1,0 +1,12 @@
+# Binaries and executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+
+# Tooling and IDEs
+.idea/
+.vscode/
+.gemini/
